@@ -1,0 +1,27 @@
+services:
+  checker:
+    build: .
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - type: bind
+        source: /run/dbus/system_bus_socket
+        target: /run/dbus/system_bus_socket
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./config.json
+        target: /config.json
+        read_only: true
+        bind:
+          create_host_path: false
+      - state:/data
+
+volumes:
+  state:

@@ -1,0 +1,11 @@
+{
+  "battery_address": "",
+  "battery_name": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "poll_seconds": 5,
+  "confirm_seconds": 20,
+  "outage_current_amps": -1.0,
+  "restoration_current_amps": 1.0,
+  "alert_timezone": "America/Havana"
+}

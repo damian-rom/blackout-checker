@@ -1,0 +1,6 @@
+config.json
+monitor.db*
+__pycache__/
+.mypy_cache/
+.venv/
+*.log
